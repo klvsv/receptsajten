@@ -4,6 +4,8 @@ En responsiv receptsajt byggd efter brief med semantisk HTML och modern CSS. Pro
 
 Fokus har legat på tillgänglighet, responsiv design, återanvändbar CSS och ett konsekvent designsystem, helt utan Javascript.
 
+![Receptsajten – Project preview](assets/images/receptsajten_screens.png)
+
 ## Innehåll
 
 - Semantisk HTML och tillgänglighetsanpassad struktur
